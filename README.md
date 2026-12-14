@@ -1,3 +1,6 @@
+# No longer maintained
+Since the Deno [acquisition disaster](https://deno.com/blog/cloudflare) the project is no longer maintained. 
+
 # gtk-deno
 
 Gtk4 widget bindings for Deno.
